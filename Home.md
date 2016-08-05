@@ -6,8 +6,9 @@ Welcome to the finder wiki!
 ....
 
 ### Fuseki
-Fuseki server can be used to establish a web interface to the triple store including a SPARQL endpoint and editor. The server can be started by executing the following command:
+Fuseki server can be used to establish a web interface to the triple store including a SPARQL endpoint and editor. The server can be started by executing the following commands:
 
-`mvn -pl fuseki exec:java`
+`cd fuseki`
+`mvn exec:java`
 
 The web server will usually listen on port 3030.
