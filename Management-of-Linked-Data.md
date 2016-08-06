@@ -17,4 +17,15 @@ For web browsers _text/html_ is the default content type.
 ### URI design
 The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/:id` and the human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
 
+#### Facility
+
+| URI | Description |
+| ---- | ---- |
+| base/facility/building| Gets a list of all buildings and their description |
+| base/facility/building/:buildingId | Gets the description of the building with given id |
+| base/facility/building/:buildingid/buildingtract | Gets a list of all building tracts of the building with the given id |
+| base/facility/buildingtract/:buildingtractId | Gets the description of the building tract with the given id |
+| base/facility/floor | Gets a list of all floors and their description |
+| base/facility/floor/:floorId  | Gets the description of the floor with the given id |
+
 ## Graphs
