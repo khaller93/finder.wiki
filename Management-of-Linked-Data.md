@@ -23,9 +23,13 @@ The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description
 | ---- | ---- |
 | base/facility/building| Gets a list of all buildings and their description |
 | base/facility/building/:buildingId | Gets the description of the building with given id |
-| base/facility/building/:buildingid/buildingtract | Gets a list of all building tracts of the building with the given id |
 | base/facility/buildingtract/:buildingtractId | Gets the description of the building tract with the given id |
 | base/facility/floor | Gets a list of all floors and their description |
-| base/facility/floor/:floorId  | Gets the description of the floor with the given id |
+| base/facility/floor/:floorId | Gets the description of the floor with the given id |
+| base/facility/floor/:floorId/room | Gets a list of all rooms on the floor with the given id |
+| base/facility/building/:buildingid/floor | Gets a list of all floors of the building with the given id |
+| base/facility/room | Gets a list of all rooms and their description |
+| base/facility/room/:roomId | Gets the description of the room with the given id |
+
 
 ## Graphs
