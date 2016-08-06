@@ -2,7 +2,7 @@ In order to handle a larger amount of linked data a comprehensive and consistenc
 
 # Design decisions
 
-## URI
+## Resource identifier
 Resources are identified uniquely by HTTP URIs that serve a human- and a machine-readable description of the corresponding resource. The different formats can be requested by using the mechanism of content negotiation.
 
 | Format type | Readable for | Content type (HTTP header) |
@@ -13,5 +13,8 @@ Resources are identified uniquely by HTTP URIs that serve a human- and a machine
 | JSON-LD | machine | application/json |  
 
 For web browsers _text/html_ is the default content type. 
+
+### URI design
+The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/:id` and the human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
 
 ## Graphs
