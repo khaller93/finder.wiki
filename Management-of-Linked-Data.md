@@ -4,6 +4,7 @@ In order to handle a larger amount of linked data a comprehensive and consistenc
 
 ## URI
 Resources are identified uniquely by HTTP URIs that serve a human- and a machine-readable description of the corresponding resource. The different formats can be requested by using the mechanism of content negotiation.
+
 | Format type | Readable for | Content type |
 |  ----------- | ------------ | ------------ 
 | HTML | human | text/html |
