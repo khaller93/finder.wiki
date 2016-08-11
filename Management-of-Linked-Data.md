@@ -3,9 +3,7 @@ In order to handle a larger amount of linked data a comprehensive and consistenc
 # Design decisions
 
 ## Resource identifier
-Resources are identified uniquely by HTTP URIs that serve a human- and a machine-readable description of the corresponding resource. The different formats can be requested by using the mechanism of content negotiation.
-
-
+Resources are identified uniquely by HTTP URIs.
 
 ### URI design
 The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/:id` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
