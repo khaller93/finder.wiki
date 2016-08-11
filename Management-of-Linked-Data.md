@@ -15,7 +15,7 @@ Resources are identified uniquely by HTTP URIs that serve a human- and a machine
 For web browsers _text/html_ is the default content type. 
 
 ### URI design
-The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/:id` and the human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
+The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/:id` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
 
 #### Facility
 
@@ -31,5 +31,9 @@ The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description
 | base/facility/floor/:floorId/room | Gets a list of all rooms on the floor with the given id |
 | base/facility/building/:buildingId/room | Gets a list of all rooms in the building with given id |
 
+### Resolving strategy
+As mentioned above resources are uniquely identified by URIs of the form `base/:id` that are consequently used by the resolving process to get the description of the corresponding resource. The desired content type of the description can be specified in the HTTP header. If the client wants to see a machine-readable description, the server simply returns the description in the desired format (RDF/XML,JSON-LD, Turtle). Otherwise if the client wants to see the HTML page of the resource, the server redirects the client to the corresponding URI (`base/page/:id`) and then the corresponding HTML page is returned. As a result an additional HTTP request is required for clients functioning as a HTML browser. This approach is called **303 URIs** by [cooluris](https://www.w3.org/TR/cooluris/). The mechanism is visualized in the following graphic.
+
+[[https://github.com/outofbits/finder-wiki/blob/master/resource_resolving_strategy.png]]
 
 ## Graphs
