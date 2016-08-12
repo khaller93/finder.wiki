@@ -6,21 +6,28 @@ In order to handle a larger amount of linked data a comprehensive and consistenc
 Resources are identified uniquely by HTTP URIs.
 
 ### URI design
-The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/:id` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
+The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/resource/:id` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
 
 #### Facility
 
+##### Resource
+
+| URI | Description |
+| --- | ----------- |
+| base/resource/facility/building/:buildingId | References to the building with the given ID |
+| base/resource/facility/buildingtract/:buildingtractId | References to the building tract with the given ID |
+| base/resource/facility/floor/:floorId | References to the floor with the given ID (floor code) |
+| base/resource/facility/room/:roomId | References to the room with the given ID (room code) |
+
+##### API
+
 | URI | Description |
 | ---- | ---- |
-| base/facility/building| Gets a list of all buildings and their description |
-| base/facility/buildingtract/:buildingtractId | Gets the description of the building tract with the given id |
-| base/facility/floor | Gets a list of all floors and their description |
-| base/facility/floor/:floorId | Gets the description of the floor with the given id |
-| base/facility/building/:buildingid/floor | Gets a list of all floors of the building with the given id |
-| base/facility/room | Gets a list of all rooms and their description |
-| base/facility/room/:roomId | Gets the description of the room with the given id |
-| base/facility/floor/:floorId/room | Gets a list of all rooms on the floor with the given id |
-| base/facility/building/:buildingId/room | Gets a list of all rooms in the building with given id |
+| base/api/v1/facility/building| Gets a list of all buildings and their description |
+| base/api/v1/facility/floor | Gets a list of all floors and their description |
+| base/api/v1/facility/building/:buildingid/floor | Gets a list of all floors of the building with the given id |
+| base/api/v1/facility/room | Gets a list of all rooms and their description |
+| base/api/v1/facility/building/:buildingId/room | Gets a list of all rooms in the building with given id |
 
 ### Resolving strategy
 As mentioned above resources are uniquely identified by URIs of the form `base/:id` that are consequently used by the resolving process to get the description of the corresponding resource. The desired content type of the description can be specified in the HTTP header. This is a quite useful tool of HTTP called content negotiation. The following table maps the format to the content type of HTTP.
