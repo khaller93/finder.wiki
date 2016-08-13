@@ -37,7 +37,7 @@ As mentioned above resources are uniquely identified by URIs of the form `base/:
 | HTML | human | text/html |
 | RDF | machine | application/rdf+xml |
 | Turtle | machine | text/turtle |
-| JSON-LD | machine | application/json |  
+| JSON-LD | machine | application/ld+json |  
 
 For web browsers _text/html_ is the default content type. 
 
