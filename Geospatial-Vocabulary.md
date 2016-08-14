@@ -23,10 +23,16 @@ Properties for describing the position and geometry of places are important for 
 ## NeoGeo Geometry Ontology
 ([_**source**_](http://geovocab.org/geometry)) Shortcut: **geom**
 
-NeoGeo Geometry Ontology is vocabulary for describing geographical regions in RDF. In comparison to `schema` this vocabulary focuses on the representation of shapes and provides for this case a more comprehensive set of properties and classes. It also provides the possibility to present a `Geometry` object in form of WKT. However, this property called `asWKT` is stated to be deprecated.
+NeoGeo Geometry Ontology is vocabulary for describing geographical regions in RDF. In comparison to `schema` this vocabulary focuses on the representation of shapes and provides for this case a more comprehensive set of properties and classes. It also provides the possibility to present a `Geometry` entity in form of WKT. However, this property called `asWKT` is stated to be deprecated.
+
+[[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/geom.png]]
+
+The advantage of this vocabulary is that more complex shapes (e.g. `MultiPolygon`, `MultiLineString`) can be presented in pure RDF without the need of using serializations like WKT, GML, etc.
 
 ## GeoSparql
 ([_**source**_](http://www.opengis.net/ont/geosparql)) Shortcut: **ogc**
+
+GeoSparql is a vocabulary for spatial information. This vocabulary focuses also on the presentation of shapes and provides properties and classes similar to `geom` for this case.
 
 [[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/ogc.png]]
 
