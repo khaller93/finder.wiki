@@ -14,7 +14,12 @@ The advantage of this vocabulary is that it is lightweight, but on the other sid
 ## schema.org
 ([_**source**_](http://www.w3.org/2012/pyRdfa/extract?uri=http%3A%2F%2Fschema.org%2Fdocs%2Fschema_org_rdfa.html&format=n3)) Shortcut: **schema**
 
-Schema is a vocabulary initiated by major search engines Google, Yahoo, and Bing among others. The vocabulary itself is a collaborative, community-driven effort and is intended to be used for enriching websites with semantics so that the experience of certain services like search engines can be enhanced (because the content can be better understood with semantic annotations).
+Schema is a vocabulary initiated by major search engines like Google, Yahoo, and Bing among others. The vocabulary itself is a collaborative, community-driven effort and is intended to be used for enriching websites with semantics so that the experience of certain services like search engines can be enhanced (because the content can be better understood with semantic annotations).
+
+Schema.org has the class `Place` for entities that have a somewhat fixed, physical extension. The vocabulary includes a set of different places like `CivicStructure`, `LocalBusiness`, etc and properties to set these places in relationship with other entities like `Event`s.
+
+Properties for describing the position and geometry of places are important for the representation of geospatial data. Schema.org provides the property `schema:geo` for that. The object of this property is either a individual of the class `GeoCoordinate` or `GeoShape`. **`GeoCoordinate`** is similar to `geo:point`, but has properties to describe the address and locality respectively in addition to the shared long/lat/alt/ properties. **GeoShape** on the other side is a class to describe shapes as the names says it. The way to describes shapes of places is quite restrictive. The property `schema:box`, `schema:polygon`, `schema:line` and `schema:circle` can be used to describe the form that is indicated by the name of the property. The description must be in textual form after a given pattern. The specification does not allow to describes shapes with GML, WKT or other form of representations.
+
 
 ## NeoGeo Geometry Ontology
 ([_**source**_](http://geovocab.org/geometry)) Shortcut: **geom**
