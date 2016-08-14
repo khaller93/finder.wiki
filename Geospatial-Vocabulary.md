@@ -20,9 +20,15 @@ Schema.org has the class `Place` for entities that have a somewhat fixed, physic
 
 Properties for describing the position and geometry of places are important for the representation of geospatial data. Schema.org provides the property `schema:geo` for that. The object of this property is either a individual of the class `GeoCoordinate` or `GeoShape`. **`GeoCoordinate`** is similar to `geo:point`, but has properties to describe the address and locality respectively in addition to the shared long/lat/alt/ properties. **GeoShape** on the other side is a class to describe shapes as the names says it. The way to describes shapes of places is quite restrictive. The property `schema:box`, `schema:polygon`, `schema:line` and `schema:circle` can be used to describe the form that is indicated by the name of the property. The description must be in textual form after a given pattern. The specification does not allow to describes shapes with GML, WKT or other form of representations.
 
-
 ## NeoGeo Geometry Ontology
 ([_**source**_](http://geovocab.org/geometry)) Shortcut: **geom**
+
+NeoGeo Geometry Ontology is vocabulary for describing geographical regions in RDF. In comparison to `schema` this vocabulary focuses on the representation of shapes and provides for this case a more comprehensive set of properties and classes. It also provides the possibility to present a `Geometry` object in form of WKT. However, this property called `asWKT` is stated to be deprecated.
+
+## GeoSparql
+([_**source**_](http://www.opengis.net/ont/geosparql)) Shortcut: **ogc**
+
+[[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/ogc.png]]
 
 
 # Use cases
