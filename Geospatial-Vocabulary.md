@@ -9,6 +9,8 @@ WGS84 is a basic vocabulary published by W3C to represent latitude, longitude an
 
 [[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/wgs84.png]]
 
+The advantage of this vocabulary is that it is lightweight, but on the other side it is not suitable for describing more complex spatial data that is going beyond describing a simple point / spatial thing.
+
 ## schema.org
 ([_**source**_](http://www.w3.org/2012/pyRdfa/extract?uri=http%3A%2F%2Fschema.org%2Fdocs%2Fschema_org_rdfa.html&format=n3)) Shortcut: **schema**
 
