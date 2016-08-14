@@ -5,12 +5,14 @@ In this chapter geospatial vocabularies are outlined.
 ## WGS84 
 ([_**source**_](https://www.w3.org/2003/01/geo/wgs84_pos)) Shortcut: **geo** 
 
-WGS84 is a basic vocabulary published by W3C to represent latitude, longitude and altitude information in the geodetic reference datum WGS84. It has a class for anything with spatial extent called `SpatialThing`. Spatial thing has one specified subclass called `point`. This subclass is represented by latitude, longitude and altitude.
+WGS84 is a basic vocabulary published by W3C to represent latitude, longitude and altitude information in the geodetic reference datum WGS84. It has a class for anything with spatial extent called `SpatialThing`. Spatial thing has one specified subclass called `point`.
+
+[[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/wgs84.png]]
 
 ## schema.org
 ([_**source**_](http://www.w3.org/2012/pyRdfa/extract?uri=http%3A%2F%2Fschema.org%2Fdocs%2Fschema_org_rdfa.html&format=n3)) Shortcut: **schema**
 
-Schema is a vocabulary initiated by major search engines Google, Yahoo, and Bing among others. The vocabulary itself is a collaborative, community-driven effort and is intended to be used for enriching websites with semantics so that the experience of certain services like search engines can be enhanced.
+Schema is a vocabulary initiated by major search engines Google, Yahoo, and Bing among others. The vocabulary itself is a collaborative, community-driven effort and is intended to be used for enriching websites with semantics so that the experience of certain services like search engines can be enhanced (because the content can be better understood with semantic annotations).
 
 ## NeoGeo Geometry Ontology
 ([_**source**_](http://geovocab.org/geometry)) Shortcut: **geom**
