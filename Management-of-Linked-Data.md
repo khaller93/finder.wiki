@@ -44,7 +44,7 @@ As mentioned above resources are uniquely identified by URIs of the form `base/<
 
 For web browsers _text/html_ is the default content type. 
 
-If the client wants to see a machine-readable description, the server simply returns the description in the desired format (RDF/XML,JSON-LD, Turtle). Otherwise if the client wants to see the HTML page of the resource, the server redirects the client to the corresponding URI (`base/page/:id`) and then the corresponding HTML page is returned. As a result an additional HTTP request is required for clients functioning as a HTML browser. This approach is called **303 URIs** by [cooluris](https://www.w3.org/TR/cooluris/). The mechanism is visualized in the following graphic.
+If the client wants to see a machine-readable description, the server simply returns the description in the desired format (RDF/XML,JSON-LD, Turtle). Otherwise if the client wants to see the HTML page of the resource, the server redirects the client to the corresponding URI (`base/page/<id>`) and then the corresponding HTML page is returned. As a result an additional HTTP request is required for clients functioning as a HTML browser. This approach is called **303 URIs** by [cooluris](https://www.w3.org/TR/cooluris/). The mechanism is visualized in the following graphic.
 
 [[https://github.com/outofbits/finder-wiki/blob/master/resource_resolving_strategy.png]]
 
