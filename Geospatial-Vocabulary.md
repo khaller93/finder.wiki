@@ -36,6 +36,16 @@ GeoSparql is a vocabulary for spatial information. This vocabulary focuses also 
 
 [[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/ogc.png]]
 
+## ISA Programme Location Core Vocabulary
+([**_source_**](https://www.w3.org/ns/locn)) Shortcut: **locn**
+
+ISA Programme Location Core Vocabulary focuses on describing the address and location of a given feature. It provides a minimum set of classes and properties for describing any place in terms of its name, address or geometry.
+
+[[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/locn.png]]
+
+This vocabulary gives the designer the freedom to decide how (s)he wants to represent the `Geometry` of a place. The place can be put in relationship with the given `Geometry` by using the property `locn:geometry`. It is recommended that the `Geometry` object of this property is either a literal (e.g. WKT, GML) or a member of one of the following classes `schema:GeoCoordinates`, `schema:GeoShape`, and `ogc:Geometry`.
+
+As a result this vocabulary can be used in combination with `ogc` or `schema` to describe the address and geometry of a place.
 
 # Use cases
 
