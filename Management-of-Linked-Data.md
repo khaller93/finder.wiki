@@ -6,31 +6,34 @@ In order to handle a larger amount of linked data a comprehensive and consistenc
 Resources are identified uniquely by HTTP URIs.
 
 ### URI design
-The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/resource/:id` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/:id`. The **id** is a path that identifies the desired resource uniquely.
+The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/<id>` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/<id>`. The **id** is a path that identifies the desired resource uniquely.
 
-#### Facility
-
-##### Resource
+#### Facility resources
 
 | URI | Description |
 | --- | ----------- |
-| /resource/facility/building/:buildingId | References to the building with the given ID |
-| /resource/facility/buildingtract/:buildingtractId | References to the building tract with the given ID |
-| /resource/facility/floor/:floorId | References to the floor with the given ID (floor code) |
-| /resource/facility/room/:roomId | References to the room with the given ID (room code) |
+| `/facility` | References to the graph that contain the complete data set of facility information |
+| `/facility/building/id/<buildingID>` | References to the building with the given ID |
+| `/facility/buildingtract/id/<buildingtractID>` | References to the building tract with the given ID |
+| `/facility/floor/id/<floorID>` | References to the floor with the given ID (floor code) |
+| `/facility/room/id/<roomID>` | References to the room with the given ID (room code) | 
 
-##### API
+#### Graph 
 
 | URI | Description |
 | ---- | ---- |
-| /api/v1/facility/building| Gets a list of all buildings and their description |
-| /api/v1/facility/floor | Gets a list of all floors and their description |
-| /api/v1/facility/building/:buildingid/floor | Gets a list of all floors of the building with the given id |
-| /api/v1/facility/room | Gets a list of all rooms and their description |
-| /api/v1/facility/building/:buildingId/room | Gets a list of all rooms in the building with given id |
+| `/datasets` | Gets a document listing a summary of all local data sets (graphs) |
+| `/facility` | References to the graph that contain the complete data set of facility information |
+
+#### Vocabulary 
+
+| URI | Description |
+| ---- | ---- |
+| `/vocab` | Gets a document listing a summary of all local vocabularies. |
+| `/vocab/facility#` | References to the facility vocabulary. |
 
 ### Resolving strategy
-As mentioned above resources are uniquely identified by URIs of the form `base/:id` that are consequently used by the resolving process to get the description of the corresponding resource. The desired content type of the description can be specified in the HTTP header. This is a quite useful tool of HTTP called content negotiation. The following table maps the format to the content type of HTTP.
+As mentioned above resources are uniquely identified by URIs of the form `base/<id>` that are consequently used by the resolving process to get the description of the corresponding resource. The desired content type of the description can be specified in the HTTP header. This is a quite useful tool of HTTP called content negotiation. The following table maps the format to the content type of HTTP.
 
 | Format type | Readable for | Content type (HTTP header) |
 |  ----------- | ------------ | ------------ 
