@@ -1,6 +1,12 @@
-In this chapter geospatial vocabularies are outlined.
+This page outlines a discussion about spatial vocabularies .
 
-# List of vocabularies
+# Geospatial terms
+
+**'Features'** and **'Geometry'** are common used terms in spatial vocabularies and describe two different concepts of geospatial science. A feature is simply an entity that can be affiliated with a location, but must not necessarily have a fixed position. A geometry is a geometric shape like a polygon, line, etc. and can be used to describe the spatial characteristics of a feature. 
+
+# Evaluation of vocabularies
+
+In this chapter different vocabularies for describing spatial data are evaluated in order to come to a conclusion, which ones are the most suitable for the cause of presenting the campus of a university including the indoor plans of buildings. 
 
 ## WGS84 
 ([_**source**_](https://www.w3.org/2003/01/geo/wgs84_pos)) Shortcut: **geo** 
@@ -18,21 +24,21 @@ Schema is a vocabulary initiated by major search engines like Google, Yahoo, and
 
 Schema.org has the class `Place` for entities that have a somewhat fixed, physical extension. The vocabulary includes a set of different places like `CivicStructure`, `LocalBusiness`, etc and properties to set these places in relationship with other entities like `Event`s.
 
-Properties for describing the position and geometry of places are important for the representation of geospatial data. Schema.org provides the property `schema:geo` for that. The object of this property is either a individual of the class `GeoCoordinate` or `GeoShape`. **`GeoCoordinate`** is similar to `geo:point`, but has properties to describe the address and locality respectively in addition to the shared long/lat/alt/ properties. **GeoShape** on the other side is a class to describe shapes as the names says it. The way to describes shapes of places is quite restrictive. The property `schema:box`, `schema:polygon`, `schema:line` and `schema:circle` can be used to describe the form that is indicated by the name of the property. The description must be in textual form after a given pattern. The specification does not allow to describes shapes with GML, WKT or other form of representations.
+Properties for describing the position and geometry of places are important for the representation of geospatial data. Schema.org provides the property `schema:geo` for that. The object of this property is either a individual of the class `GeoCoordinate` or `GeoShape`. **`GeoCoordinate`** is similar to `geo:point`, but has properties to describe the address and locality respectively in addition to the shared long/lat/alt/ properties. **GeoShape** on the other side is a class to describe shapes as it could be guessed due to the name, but the way to describes shapes of places is quite restrictive. The property `schema:box`, `schema:polygon`, `schema:line` and `schema:circle` can be used to describe the form that is indicated by the name of the property. The description must be in textual form after a given pattern. The specification does not allow to describes shapes with GML, WKT or other forms of representation.
 
 ## NeoGeo Geometry Ontology
 ([_**source**_](http://geovocab.org/geometry)) Shortcut: **geom**
 
-NeoGeo Geometry Ontology is vocabulary for describing geographical regions in RDF. In comparison to `schema` this vocabulary focuses on the representation of shapes and provides for this case a more comprehensive set of properties and classes. It also provides the possibility to present a `Geometry` entity in form of WKT. However, this property called `asWKT` is stated to be deprecated.
+NeoGeo Geometry Ontology is vocabulary for describing geographical regions. In comparison to `schema` this vocabulary focuses on the representation of shapes and provides for this case a more comprehensive set of properties and classes. It also provides the possibility to present a `Geometry` entity in form of WKT. However, this property called `asWKT` is stated to be deprecated.
 
 [[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/geom.png]]
 
 The advantage of this vocabulary is that more complex shapes (e.g. `MultiPolygon`, `MultiLineString`) can be presented in pure RDF without the need of using serializations like WKT, GML, etc.
 
-## GeoSparql
+## GeoSPARQL
 ([_**source**_](http://www.opengis.net/ont/geosparql)) Shortcut: **ogc**
 
-GeoSparql is a vocabulary for spatial information. This vocabulary focuses also on the presentation of shapes and provides properties and classes similar to `geom` for this case.
+GeoSparql is not only a vocabulary for describing spatial data (features, geometries and their relationship), but also an attempt for standardizing the way spatial data can be queried using SPARQL to overcome the situation that different triple stores have different implementations. The two main classes of this vocabulary are `Feature` and `Geometry`.
 
 [[https://github.com/outofbits/finder-wiki/blob/master/vocabulary/ogc.png]]
 
