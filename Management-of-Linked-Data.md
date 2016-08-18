@@ -8,29 +8,29 @@ Resources are identified uniquely by HTTP URIs.
 ### URI design
 The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/<id>` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/<id>`. The **id** is a path that identifies the desired resource uniquely.
 
-#### Facility resources
+#### Spatial Information
 
 | URI | Description |
 | --- | ----------- |
-| `/facility` | References to the graph that contain the complete data set of facility information |
-| `/facility/building/id/<buildingID>` | References to the building with the given ID |
-| `/facility/buildingtract/id/<buildingtractID>` | References to the building tract with the given ID |
-| `/facility/floor/id/<floorID>` | References to the floor with the given ID (floor code) |
-| `/facility/room/id/<roomID>` | References to the room with the given ID (room code) | 
+| `/spatial` | References to the graph that contain the complete data set of spatial information |
+| `/spatial/building/id/<buildingID>` | References to the building with the given ID |
+| `/spatial/buildingtract/id/<buildingtractID>` | References to the building tract with the given ID |
+| `/spatial/floor/id/<floorID>` | References to the floor with the given ID (floor code) |
+| `/spatial/room/id/<roomID>` | References to the room with the given ID (room code) | 
 
 #### Graph 
 
 | URI | Description |
 | ---- | ---- |
 | `/datasets` | Gets a document listing a summary of all local data sets (graphs) |
-| `/facility` | References to the graph that contain the complete data set of facility information |
+| `/spatial` | References to the graph that contain the complete data set of spatial information |
 
 #### Vocabulary 
 
 | URI | Description |
 | ---- | ---- |
 | `/vocab` | Gets a document listing a summary of all local vocabularies. |
-| `/vocab/facility#` | References to the facility vocabulary. |
+| `/vocab/spatial#` | References to the spatial vocabulary. |
 
 ### Resolving strategy
 As mentioned above resources are uniquely identified by URIs of the form `base/<id>` that are consequently used by the resolving process to get the description of the corresponding resource. The desired content type of the description can be specified in the HTTP header. This is a quite useful tool of HTTP called content negotiation. The following table maps the format to the content type of HTTP.
