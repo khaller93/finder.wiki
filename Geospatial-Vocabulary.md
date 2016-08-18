@@ -56,7 +56,7 @@ As a result this vocabulary can be used in combination with `ogc` or `schema` to
 # Use cases
 
 ## LinkedGeoData
-LinkedGeoData ([link](http://linkedgeodata.org/About)) is a project for providing spatial data collected by the community of OpenStreetMaps ([link](https://www.openstreetmap.org/)) as Linked Open Data. The vocabulary of LinkedGeoData uses the property `geos:asWTK` to represent ways, buildings and other spatial entities in this format as well as the property `geom:geometry` for pointing to a geometrical representation `geom:Geometry` of a certain feature.
+LinkedGeoData ([link](http://linkedgeodata.org/About)) is a project for providing spatial data collected by the community of OpenStreetMaps ([link](https://www.openstreetmap.org/)) as Linked Open Data. The vocabulary of LinkedGeoData uses the property `geos:asWTK` to represent ways, buildings and other spatial entities in this format as well as the property `geom:geometry` for pointing to a geometrical representation `geom:Geometry` of a certain feature. Alongside the mentioned ones `geo:lat` and `geo:long` are also used.
 
 ## University of Southampton
 University of Southampton ([link](http://data.southampton.ac.uk/)) provides spatial data about the campus among other as Linked Open Data. In the provided linked data the properties `geo:lat` and `geo:long` are used to describe spatial points and `dct:spatial` to describe the geometry of buildings using WKT.
