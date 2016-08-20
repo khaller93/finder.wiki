@@ -6,7 +6,7 @@ In order to handle a larger amount of linked data a comprehensive and consistenc
 Resources are identified uniquely by HTTP URIs.
 
 ### URI design
-The **base** URI is `http://lod.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/<id>` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/<id>`. The **id** is a path that identifies the desired resource uniquely.
+The **base** URI is `http://finder.tuwien.ac.at/`. The machine-readable description can be found at the URL `base/<id>` and is at the same time the unique identifier for the resource.The human-readable page of the resource can be found at`base/page/<id>`. The **id** is a path that identifies the desired resource uniquely.
 
 #### Spatial Information
 
